@@ -110,3 +110,9 @@ If something breaks or you have a question, leave a comment on its itch page and
 
 The other free samples are listed in the [Free Godot 4 VFX](https://github.com/kai777123/godot-4-free-vfx) collection, and each one has its own repository, like this one.
 
+## Guides
+
+- [How to make rain in Godot 4](https://kai777123.github.io/gennai-vfx/rain-effect-godot-4.html): rain that follows the camera, then snow, fog, shelter and splashes.
+- [Rain and weather in Godot 4](https://kai777123.github.io/gennai-vfx/vfx/rain-and-weather-godot-4.html): with a demo that runs in the page.
+- [Why effects look different in Godot 4's Compatibility renderer and Web exports](https://kai777123.github.io/gennai-vfx/compatibility-renderer-vfx-godot-4.html): this sample runs on Forward+, Mobile and Compatibility, and this page shows what changes between them and why.
+- All guides and the full list of packs: [kai777123.github.io/gennai-vfx](https://kai777123.github.io/gennai-vfx/)
