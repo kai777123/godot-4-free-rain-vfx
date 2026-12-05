@@ -105,3 +105,8 @@ If something breaks or you have a question, leave a comment on its itch page and
   version's page in your browser. The rain addon is unchanged apart from that link in a
   doc comment.
 - 1.0 - First release.
+
+## More free Godot 4 VFX
+
+The other free samples are listed in the [Free Godot 4 VFX](https://github.com/kai777123/godot-4-free-vfx) collection, and each one has its own repository, like this one.
+
